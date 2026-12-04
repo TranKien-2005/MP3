@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- "Phòng nghe xưa": walnut cabinet, brass, ivory paper, ink -->
+    <color name="wood">#FF3B2416</color>
+    <color name="plate">#FF22140C</color>
+    <color name="brass">#FFC9A45C</color>
+    <color name="brass_line">#99C9A45C</color>
+    <color name="paper">#FFEFE6D2</color>
+    <color name="ink">#FF241C15</color>
+    <color name="ink_muted">#FF6A5A48</color>
+    <color name="key">#FFEFE2C2</color>
+    <color name="key_down">#FFD3BF98</color>
+    <color name="key_shadow">#FFA48D68</color>
+    <color name="key_shadow_down">#FF8D7653</color>
+    <color name="amber">#FFF5A524</color>
+    <color name="cinnabar">#FFB8432F</color>
+    <color name="glass">#FFEFE2C2</color>
+
+    <!-- legacy names used across the app, remapped to the theme -->
+    <color name="bg">@color/wood</color>
+    <color name="surface">@color/plate</color>
+    <color name="surface2">#FF2E1C12</color>
+    <color name="surface3">#FF4A3020</color>
+    <color name="stroke">#4DC9A45C</color>
+    <color name="text_primary">#FFF6EAD0</color>
+    <color name="text_secondary">#FFD8C49E</color>
+    <color name="text_tertiary">#FFB09A78</color>
+
+    <!-- accent choices (names kept for compatibility, colours are vintage) -->
+    <color name="accent_violet">#FFF5A524</color>   <!-- hổ phách -->
+    <color name="accent_violet2">#FFC9A45C</color>
+    <color name="accent_green">#FFE0785A</color>    <!-- đỏ son -->
+    <color name="accent_green2">#FFB8432F</color>
+    <color name="accent_ocean">#FFE2C07A</color>    <!-- đồng thau -->
+    <color name="accent_ocean2">#FFA9843F</color>
+    <color name="accent_sunset">#FFB5C47E</color>   <!-- xanh rêu -->
+    <color name="accent_sunset2">#FF7E9A5B</color>
+    <color name="accent_rose">#FF9DB8D6</color>     <!-- xanh chàm -->
+    <color name="accent_rose2">#FF5B7FA6</color>
+    <color name="accent_gold">#FFEBA898</color>     <!-- hồng phấn -->
+    <color name="accent_gold2">#FFB86A5E</color>
+</resources>

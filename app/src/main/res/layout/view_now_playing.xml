@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_wood"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:id="@+id/np_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="10dp">
+
+        <!-- top: knob · nameplate · knob -->
+        <FrameLayout
+            android:id="@+id/np_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="6dp">
+
+            <com.example.mp3.ui.view.KnobButton
+                android:id="@+id/np_close"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="start|top"
+                android:contentDescription="Thu nhỏ trình phát"
+                android:src="@drawable/ic_down" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginHorizontal="56dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_logo_plate"
+                    android:fontFamily="@font/playfair_black"
+                    android:importantForAccessibility="no"
+                    android:letterSpacing="0.22"
+                    android:paddingHorizontal="20dp"
+                    android:paddingVertical="6dp"
+                    android:text="AURORA"
+                    android:textColor="#FFF3E3BD"
+                    android:textSize="17sp" />
+
+                <TextView
+                    android:id="@+id/np_source"
+                    style="@style/Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:ellipsize="end"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <com.example.mp3.ui.view.KnobButton
+                android:id="@+id/np_more"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="end|top"
+                android:contentDescription="Tùy chọn khác"
+                android:src="@drawable/ic_more" />
+        </FrameLayout>
+
+        <!-- turntable stage: the tonearm is the seek bar -->
+        <FrameLayout
+            android:id="@+id/np_stage"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="6dp"
+            android:layout_weight="1"
+            android:minHeight="200dp">
+
+            <com.example.mp3.ui.view.ArtStage
+                android:id="@+id/np_art"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|bottom"
+                android:layout_marginBottom="4dp"
+                android:gravity="end"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/np_time_plate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_time_plate"
+                    android:gravity="end"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="5dp">
+
+                    <TextView
+                        android:id="@+id/np_pos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/label"
+                        android:fontFeatureSettings="tnum"
+                        android:includeFontPadding="false"
+                        android:text="0:00"
+                        android:textColor="@color/text_primary"
+                        android:textSize="24sp" />
+
+                    <TextView
+                        android:id="@+id/np_dur"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/label"
+                        android:fontFeatureSettings="tnum"
+                        android:letterSpacing="0.08"
+                        android:text="/ 0:00"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/np_seek_hint"
+                    style="@style/Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:letterSpacing="0.14"
+                    android:text="Kéo cần đọc để tua"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <com.example.mp3.ui.view.VisualizerView
+                android:id="@+id/np_viz"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_gravity="top"
+                android:alpha="0.02"
+                android:importantForAccessibility="no" />
+        </FrameLayout>
+
+        <!-- title row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/np_titles"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/np_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="marquee"
+                    android:fontFamily="@font/display"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:textColor="#FFF6EAD0"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/np_artist"
+                        style="@style/Text.Sub"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/np_badge"
+                        style="@style/Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_pill"
+                        android:letterSpacing="0.08"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="2dp"
+                        android:textColor="@color/text_primary"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.example.mp3.ui.view.HeartView
+                android:id="@+id/np_heart"
+                android:layout_width="52dp"
+                android:layout_height="52dp" />
+        </LinearLayout>
+
+        <!-- lyrics printed on a paper card: tap a line to seek -->
+        <LinearLayout
+            android:id="@+id/np_lyrics_card"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="0.62"
+            android:background="@drawable/bg_paper_card"
+            android:elevation="4dp"
+            android:minHeight="132dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="14dp"
+            android:paddingTop="9dp"
+            android:paddingBottom="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/np_lyrics_label"
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Lời · chạm một dòng để tua" />
+
+                <TextView
+                    android:id="@+id/np_lyrics_side"
+                    style="@style/Text.Ink.Label.Muted"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/rule_double" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/np_lyrics"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:overScrollMode="never" />
+
+                <LinearLayout
+                    android:id="@+id/np_lyrics_empty"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/np_lyrics_msg"
+                        style="@style/Text.Ink"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:maxLines="3"
+                        android:text="Bài này chưa có lời. Nhập tệp .lrc hoặc đặt tệp .lrc cùng tên cạnh bài hát." />
+
+                    <TextView
+                        android:id="@+id/np_lyrics_import"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_ink_outline"
+                        android:fontFamily="@font/body"
+                        android:gravity="center"
+                        android:paddingHorizontal="16dp"
+                        android:text="Nhập lời (.lrc)"
+                        android:textColor="@color/ink"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- transport: piano keys -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_key_tray"
+            android:orientation="horizontal"
+            android:padding="6dp">
+
+            <LinearLayout
+                android:id="@+id/np_shuffle_key"
+                style="@style/Key"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_weight="1"
+                android:contentDescription="Trộn bài"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/np_shuffle"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_shuffle"
+                    app:tint="@color/ink" />
+
+                <TextView
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Trộn"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/np_prev"
+                style="@style/Key"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Bài trước"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_prev"
+                    app:tint="@color/ink" />
+
+                <TextView
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Lùi"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/np_play_key"
+                style="@style/Key"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Phát hoặc tạm dừng"
+                android:orientation="vertical">
+
+                <com.example.mp3.ui.view.PlayPauseView
+                    android:id="@+id/np_play"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:clickable="false"
+                    android:duplicateParentState="true"
+                    android:focusable="false"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/np_play_cap"
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Phát"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/np_next"
+                style="@style/Key"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Bài tiếp"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_next"
+                    app:tint="@color/ink" />
+
+                <TextView
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Tới"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/np_repeat_key"
+                style="@style/Key"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Lặp lại"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/np_repeat"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_repeat"
+                    app:tint="@color/ink" />
+
+                <TextView
+                    style="@style/Text.Ink.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Lặp"
+                    android:textSize="10sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- tools: brass-rimmed keys -->
+        <LinearLayout
+            android:id="@+id/np_tools"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/np_timer"
+                style="@style/BrassOutline"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:contentDescription="Hẹn giờ tắt"
+                android:text="Hẹn giờ"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/np_speed"
+                style="@style/BrassOutline"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Tốc độ phát"
+                android:text="1.0×" />
+
+            <TextView
+                android:id="@+id/np_ab"
+                style="@style/BrassOutline"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Lặp đoạn A-B"
+                android:text="A–B" />
+
+            <TextView
+                android:id="@+id/np_eq"
+                style="@style/BrassOutline"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Bộ cân bằng âm sắc"
+                android:text="Âm sắc"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/np_queue"
+                style="@style/BrassOutline"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:contentDescription="Hàng đợi"
+                android:text="Hàng đợi"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

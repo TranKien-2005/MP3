@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Chương trình giờ này": a printed radio-programme listing for the current part of the day -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginTop="18dp"
+    android:background="@drawable/bg_paper_card"
+    android:elevation="4dp"
+    android:orientation="vertical"
+    android:paddingHorizontal="18dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rule_ink_bottom"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingBottom="7dp">
+
+        <TextView
+            style="@style/Text.Ink.Label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:letterSpacing="0.16"
+            android:text="Chương trình giờ này"
+            android:textAllCaps="true"
+            android:textColor="@color/cinnabar" />
+
+        <TextView
+            android:id="@+id/program_slot"
+            style="@style/Text.Ink.Label.Muted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFeatureSettings="lnum" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/program_title"
+        style="@style/Text.Ink.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/program_blurb"
+        style="@style/Text.Ink.Muted"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:lineSpacingMultiplier="1.12" />
+
+    <LinearLayout
+        android:id="@+id/program_rows"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/program_play"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_ink_button"
+            android:drawableStart="@drawable/ic_play"
+            android:drawablePadding="6dp"
+            android:drawableTint="@color/paper"
+            android:fontFamily="@font/body"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="18dp"
+            android:paddingBottom="4dp"
+            android:text="Nghe chương trình"
+            android:textColor="@color/paper"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/program_all"
+            style="@style/Text.Ink.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:letterSpacing="0.12"
+            android:paddingHorizontal="6dp"
+            android:textAllCaps="true" />
+    </LinearLayout>
+</LinearLayout>

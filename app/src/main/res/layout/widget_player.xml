@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home-screen widget: a small radio. Record on the left, nameplate text, three piano keys.
+     RemoteViews run in the launcher without AppCompat, so icons use android:tint (UseAppTint ignored). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_widget">
+
+    <LinearLayout
+        android:id="@+id/w_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="10dp">
+
+        <ImageView
+            android:id="@+id/w_art"
+            android:layout_width="84dp"
+            android:layout_height="84dp"
+            android:contentDescription="Đĩa đang quay"
+            android:scaleType="fitCenter"
+            android:src="@drawable/widget_art_placeholder" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/w_caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-condensed"
+                android:letterSpacing="0.16"
+                android:maxLines="1"
+                android:text="AURORA · ĐÀI"
+                android:textColor="#FFF5A524"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/w_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="serif"
+                android:maxLines="1"
+                android:text="Aurora Music"
+                android:textColor="#FFF6EAD0"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/w_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="serif"
+                android:maxLines="1"
+                android:text="Chạm để mở"
+                android:textColor="#FFD8C49E"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_key_tray"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <ImageButton
+                    android:id="@+id/w_prev"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_key"
+                    android:contentDescription="Bài trước"
+                    android:paddingBottom="4dp"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_prev"
+                    android:tint="#FF241C15"
+                    tools:ignore="UseAppTint" />
+
+                <ImageButton
+                    android:id="@+id/w_play"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_key"
+                    android:contentDescription="Phát"
+                    android:paddingBottom="4dp"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_play"
+                    android:tint="#FF241C15"
+                    tools:ignore="UseAppTint" />
+
+                <ImageButton
+                    android:id="@+id/w_next"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_key"
+                    android:contentDescription="Bài tiếp"
+                    android:paddingBottom="4dp"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_next"
+                    android:tint="#FF241C15"
+                    tools:ignore="UseAppTint" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

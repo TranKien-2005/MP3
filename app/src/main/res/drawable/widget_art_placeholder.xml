@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- a record on a brass-rimmed platter, used before the real label is drawn -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp"
+    android:height="84dp"
+    android:viewportWidth="84"
+    android:viewportHeight="84">
+    <path android:fillColor="#FFC9A45C" android:pathData="M42,42m-41,0a41,41 0,1 1,82 0a41,41 0,1 1,-82 0" />
+    <path android:fillColor="#FF161210" android:pathData="M42,42m-38.5,0a38.5,38.5 0,1 1,77 0a38.5,38.5 0,1 1,-77 0" />
+    <path android:strokeColor="#24FFF0DC" android:strokeWidth="0.7" android:pathData="M42,42m-33,0a33,33 0,1 1,66 0a33,33 0,1 1,-66 0" />
+    <path android:strokeColor="#24FFF0DC" android:strokeWidth="0.7" android:pathData="M42,42m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0" />
+    <path android:strokeColor="#24FFF0DC" android:strokeWidth="0.7" android:pathData="M42,42m-21,0a21,21 0,1 1,42 0a21,21 0,1 1,-42 0" />
+    <path android:fillColor="#FFB8432F" android:pathData="M42,42m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <path android:fillColor="#FFF3E6CC" android:pathData="M33,36.5h18v1.4h-18z" />
+    <path android:fillColor="#FFF3E6CC" android:pathData="M42,42m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

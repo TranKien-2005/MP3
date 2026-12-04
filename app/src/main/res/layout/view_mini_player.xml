@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mini_card"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:layout_marginHorizontal="12dp"
+    android:background="@drawable/bg_plate"
+    android:clipToOutline="true"
+    android:contentDescription="Mở trình phát"
+    android:visibility="gone">
+
+    <View
+        android:id="@+id/mini_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingEnd="4dp">
+
+        <FrameLayout
+            android:layout_width="46dp"
+            android:layout_height="46dp">
+
+            <com.example.mp3.ui.view.MiniVinylView
+                android:id="@+id/mini_vinyl"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/mini_art"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                app:shapeAppearanceOverlay="@style/Circle" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/mini_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mini_title"
+                style="@style/Text.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/mini_artist"
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:letterSpacing="0.1"
+                android:maxLines="1"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+
+        <com.example.mp3.ui.view.HeartView
+            android:id="@+id/mini_heart"
+            android:layout_width="42dp"
+            android:layout_height="42dp" />
+
+        <com.example.mp3.ui.view.PlayPauseView
+            android:id="@+id/mini_play"
+            android:layout_width="44dp"
+            android:layout_height="44dp" />
+
+        <ImageButton
+            android:id="@+id/mini_next"
+            style="@style/IconBtn"
+            android:contentDescription="Bài tiếp"
+            android:src="@drawable/ic_next" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/mini_track"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_gravity="bottom"
+        android:background="#1AC9A45C" />
+
+    <View
+        android:id="@+id/mini_progress"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_gravity="bottom"
+        android:background="@color/amber"
+        android:transformPivotX="0dp" />
+
+</FrameLayout>

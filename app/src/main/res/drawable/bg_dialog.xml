@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- dialog window: dark plate with a brass rim -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="24dp"
+    android:insetTop="24dp"
+    android:insetRight="24dp"
+    android:insetBottom="24dp">
+    <shape>
+        <solid android:color="@color/plate" />
+        <stroke android:width="1.5dp" android:color="#B3C9A45C" />
+        <corners android:radius="20dp" />
+    </shape>
+</inset>

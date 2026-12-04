@@ -1,0 +1,189 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MP3" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_violet</item>
+        <item name="colorOnPrimary">@color/ink</item>
+        <item name="colorSecondary">@color/accent_violet2</item>
+        <item name="accentSecondary">@color/accent_violet2</item>
+        <item name="colorPrimaryContainer">@color/surface3</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainer">@color/surface2</item>
+        <item name="colorSurfaceContainerHigh">@color/surface2</item>
+        <item name="colorSurfaceContainerHighest">@color/surface3</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorOutline">@color/text_tertiary</item>
+        <item name="colorOutlineVariant">@color/stroke</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@drawable/bg_wood</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textViewStyle">@style/Widget.MP3.TextView</item>
+        <item name="android:popupMenuStyle">@style/Widget.MP3.PopupMenu</item>
+        <item name="popupMenuStyle">@style/Widget.MP3.PopupMenu</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.MP3.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.MP3.Dialog</item>
+    </style>
+
+    <style name="Theme.MP3" parent="Base.Theme.MP3" />
+
+    <style name="ThemeOverlay.MP3.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.MP3.BottomSheet</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Widget.MP3.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/plate</item>
+        <item name="shapeAppearance">@style/Shape.MP3.Sheet</item>
+    </style>
+
+    <style name="Shape.MP3.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.MP3.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/plate</item>
+        <item name="colorSurfaceContainerHigh">@color/plate</item>
+        <item name="android:fontFamily">@font/body</item>
+    </style>
+
+    <style name="Widget.MP3.TextView" parent="android:Widget.TextView">
+        <item name="android:fontFamily">@font/body</item>
+    </style>
+
+    <style name="Widget.MP3.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_plate</item>
+    </style>
+
+    <!-- Accent overlays, applied at runtime -->
+    <style name="Accent.Violet" parent="">
+        <item name="colorPrimary">@color/accent_violet</item>
+        <item name="colorSecondary">@color/accent_violet2</item>
+        <item name="accentSecondary">@color/accent_violet2</item>
+    </style>
+    <style name="Accent.Green" parent="">
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorSecondary">@color/accent_green2</item>
+        <item name="accentSecondary">@color/accent_green2</item>
+    </style>
+    <style name="Accent.Ocean" parent="">
+        <item name="colorPrimary">@color/accent_ocean</item>
+        <item name="colorSecondary">@color/accent_ocean2</item>
+        <item name="accentSecondary">@color/accent_ocean2</item>
+    </style>
+    <style name="Accent.Sunset" parent="">
+        <item name="colorPrimary">@color/accent_sunset</item>
+        <item name="colorSecondary">@color/accent_sunset2</item>
+        <item name="accentSecondary">@color/accent_sunset2</item>
+    </style>
+    <style name="Accent.Rose" parent="">
+        <item name="colorPrimary">@color/accent_rose</item>
+        <item name="colorSecondary">@color/accent_rose2</item>
+        <item name="accentSecondary">@color/accent_rose2</item>
+    </style>
+    <style name="Accent.Gold" parent="">
+        <item name="colorPrimary">@color/accent_gold</item>
+        <item name="colorSecondary">@color/accent_gold2</item>
+        <item name="accentSecondary">@color/accent_gold2</item>
+    </style>
+
+    <!-- Text styles -->
+    <style name="Text.H1" parent="">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/display</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="Text.H2" parent="">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/display</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Text.Title" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/body</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="Text.Sub" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/body</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="Text.Caption" parent="">
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">@font/label</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- "Phòng nghe xưa" additions -->
+    <style name="Text.Ink" parent="">
+        <item name="android:fontFamily">@font/body</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="Text.Ink.Muted" parent="Text.Ink">
+        <item name="android:textColor">@color/ink_muted</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="Text.Ink.Title" parent="Text.Ink">
+        <item name="android:fontFamily">@font/display</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="Text.Ink.Label" parent="">
+        <item name="android:fontFamily">@font/label</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Text.Ink.Label.Muted" parent="Text.Ink.Label">
+        <item name="android:textColor">@color/ink_muted</item>
+    </style>
+    <style name="Key" parent="">
+        <item name="android:background">@drawable/bg_key</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/label</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="tint">@color/ink</item>
+    </style>
+    <style name="BrassOutline" parent="">
+        <item name="android:background">@drawable/bg_brass_outline</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/label</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="tint">@color/text_primary</item>
+    </style>
+    <style name="IconBtn" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/text_primary</item>
+    </style>
+</resources>
